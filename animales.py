@@ -7,6 +7,7 @@ def mostrar_animales():
         "Perro",
         "Gato",
         "Loro",
+        "Lobo",
         "Rana"
     ]
     for a in animales:
